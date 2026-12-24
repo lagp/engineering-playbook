@@ -11,7 +11,7 @@ Each principle is short and grounded in a real case, not in theory.
 | ID | Principle | Status |
 | --- | --- | --- |
 | P001 | [Understand Before Coding](01-principles/P001-understand-before-coding.md) | Published |
-| P002 | Simplicity over Cleverness | Coming |
+| P002 | [Simplicity over Cleverness](01-principles/P002-simplicity-over-cleverness.md) | Published |
 | P003 | Design for Change | Coming |
 | P004 | Maintainability First | Coming |
 | P005 | Consistency Matters | Coming |

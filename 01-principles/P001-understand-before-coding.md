@@ -46,7 +46,7 @@ Multilingual support and the Keycloak integration then landed on a base that cou
 
 ## Related
 
-- P002 · Simplicity over Cleverness (coming)
+- [P002 · Simplicity over Cleverness](P002-simplicity-over-cleverness.md)
 - P003 · Design for Change (coming)
 
 ## Revision history
