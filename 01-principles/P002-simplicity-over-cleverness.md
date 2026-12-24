@@ -33,7 +33,7 @@ The change touched 269 files, and the total size barely changed: about 5,400 lin
 ## Related
 
 - [P001 · Understand Before Coding](P001-understand-before-coding.md)
-- P003 · Design for Change (coming)
+- [P003 · Design for Change](P003-design-for-change.md)
 - P004 · Maintainability First (coming)
 
 ## Revision history
